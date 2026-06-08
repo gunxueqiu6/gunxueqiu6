@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm gunxueqiu 👋</h1>
 
 <p align="center">
-  <b>Full-Stack Developer</b> &middot; AI-Powered Builder &middot; 30 Years Across the Stack
+  <b>Full-Stack Developer</b> &middot; AI-Powered Builder &middot; 5 Years Across the Stack
 </p>
 
 <p align="center">
-  <i>"如果 AI 能做的，就让 AI 去做。我只做人该做的事——思考，判断，创造。"</i>
+  <i>"我只做人该做的事——思考，判断，创造。"</i>
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
 
 ### 📖 About Me
 
-我是一个用 AI 做开发的程序员。不是 "AI 辅助"，而是 **AI 驱动**——从想法到代码，从调试到部署，AI 是我的引擎。30 年全栈经历，写过 12 门语言，建过交易系统，搭过 Agent 框架，折腾过供应链。每一个项目都像自己的宝宝，有名字，有故事，有它存在的理由。
+**AI 驱动**——从想法到代码，从调试到部署，AI 是我的引擎。5 年全栈经历，写过 12 门语言，建过交易系统，搭过 Agent 框架，折腾过供应链。每一个项目都像自己的宝宝，有名字，有故事，有它存在的理由。
 
 我不挑技术栈——因为 AI 也不挑。今天用 Python 写隐私网关，明天用 Rust 写套利机器人。工具服务于想法，而不是反过来。
 
