@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm ggunxueqiu 👋</h1>
+<h1 align="center">Hi, I'm gunxueqiu 👋</h1>
 
 <p align="center">
   <b>Full-Stack Developer</b> &middot; AI-Powered Builder &middot; 30 Years Across the Stack
