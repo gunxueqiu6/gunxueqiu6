@@ -11,6 +11,8 @@
 <p align="center">
   <a href="https://github.com/gunxueqiu6?tab=followers"><img src="https://img.shields.io/github/followers/gunxueqiu6?label=Follow&style=social" alt="Follow @gunxueqiu6"></a>
   <img src="https://komarev.com/ghpvc/?username=gunxueqiu6&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
+  <br>
+  <a href="https://privacygw.pages.dev"><img src="https://img.shields.io/badge/🌐-privacygw.pages.dev-0E75B6?style=flat" alt="Website"></a>
 </p>
 
 ---
@@ -60,7 +62,7 @@ AI 编辑器、Copilot、ChatGPT……你用的每一个 AI 工具都在向外�
 
 🟡 持续迭代 &middot; `Python` `Rust` &middot; ⭐ 2
 
-[→ 查看项目](https://github.com/gunxueqiu6/ai-privacy-gateway)
+[→ GitHub](https://github.com/gunxueqiu6/ai-privacy-gateway) &nbsp;·&nbsp; [→ 官网](https://privacygw.pages.dev)
 
 </td>
 <td width="50%">
